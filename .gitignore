@@ -1,0 +1,11 @@
+# Configuración privada
+.env
+README_PRIVADO.md
+
+# Entorno y cachés de Python
+.venv/
+venv/
+myenv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

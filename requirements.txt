@@ -1,0 +1,6 @@
+ipykernel
+nbconvert
+pandas
+matplotlib
+pymongo
+python-dotenv
